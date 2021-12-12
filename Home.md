@@ -1,0 +1,1 @@
+Welcome to the C# wiki! You'll find documentation on how to use the various things that I have in this repo. Not everything will be documented as there are some projects in here that are just for fun. Feel free to use anything in here in anyway that you like and I hope that you'll find something useful here.
