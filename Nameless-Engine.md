@@ -57,8 +57,26 @@ you can use the Nameless Engine.
             using (var game = new Engine("Awesome Game", onConstruct, onLoad, new EmptyDebug()))
                 game.Run();
     }
+# Loading Content
+Content loading is pretty straightforward. You can do this however you want but the engine offers some methods that can help you with this.
+The Helpers static class comes with some methods that can be used for this purpose.
+
+## GetFileNamesFromFolder(string path)
+This method will get all the names in the folder starting from Content. For example,
+- "Content/Sprites"
+- "Content/BGM"
+- "Content/Sounds"
+or whatever other folders you have.
+
+##  SoundEffect[] LoadWavFilesFromFolder(FileInfo[] filenames)
+This will load the files that you got from "GetFileNamesFromFolder". This method can be used
+for both BGMs and sound clips.
+
+## Texture2D[] LoadTexturesFromFolder(GraphicsDevice gd, FileInfo[] fileNames)
+This will load the textures that you got from "GetFileNamesFromFolder". The fewer textures you have,
+the better for performance reasons but the engine gives you the flexibility to use as many or as few
+as textures as you'd like.
 
 # Notes
-
 - Currently the max controller count can be no more than 4. Some tweaks and testing needs to be done to (possibly) change this limitation.
 - The minimal example obviously doesn't do anything but it should at least give a good idea of how to initialize a game.
