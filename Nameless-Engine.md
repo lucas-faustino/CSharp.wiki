@@ -10,7 +10,7 @@ The purpose of this thing is to allow you to quickly get a game going but with t
 - A way to load .wavs and .pngs from folders so you can draw them later
 - A controller input system
 - A keyboard input system
-- A sound system with for Both BGM and sound clips
+- A sound system for Both BGM and sound clips
 - A module system (for objects that need to persist between scenes)
 
 # Setting Things Up
