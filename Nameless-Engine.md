@@ -57,3 +57,8 @@ you can use the Nameless Engine.
             using (var game = new Engine("Awesome Game", onConstruct, onLoad, new EmptyDebug()))
                 game.Run();
     }
+
+# Notes
+
+- Currently the max controller count can be no more than 4. Some tweaks and testing needs to be done to (possibly) change this limitation.
+- The minimal example obviously doesn't do anything but it should at least give a good idea of how to initialize a game.
