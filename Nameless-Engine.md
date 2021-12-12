@@ -39,18 +39,18 @@ you can use the Nameless Engine.
         static void Main()
         {
             var onConstruct = new EngineOnConstructParameters(
-                new SceneBase[] { },
-                new Microsoft.Xna.Framework.Audio.SoundEffect[] { },
-                new Microsoft.Xna.Framework.Audio.SoundEffect[] { },
-                new ModuleManager(new IModule[] { }),
-                new NativeScreen(640, 360),
-                new Point(8, 8),
-                4
+                scenes: new SceneBase[] { },
+                bgms: new Microsoft.Xna.Framework.Audio.SoundEffect[] { },
+                clips: new Microsoft.Xna.Framework.Audio.SoundEffect[] { },
+                moduleManager: new ModuleManager(new IModule[] { }),
+                nativeScreen: new NativeScreen(640, 360),
+                tileSize: new Point(8, 8),
+                maxControllers: 4
             );
 
             var onLoad = new EngineOnLoadParameters(
-                graphicsDevice => new Texture2D[] { },
-                context => { },
+                loadTextures: graphicsDevice => new Texture2D[] { },
+                setInitialScene: context => { },
                 isInitFullScreen: false
             );
 
