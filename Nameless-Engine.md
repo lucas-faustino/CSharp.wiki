@@ -19,7 +19,7 @@ You'll need the FNA framework in order to use the Nameless Engine: [Download](ht
 Make sure you set the framework up as instructed (you'll need the DLLs for FNA, FAudio, FNA3D, and SDL2). Once you have those,
 you can use the Nameless Engine.
 
-# Running a Minimal Example
+# Running a Minimal Example To Get a Black Window
   
     using System;
     using System.Collections.Generic; 
